@@ -85,7 +85,3 @@ In short: Context handles small, app-wide settings and simple user session; Redu
 - IDs: generated incrementally per user’s task list.
 
 
-
-### License
-
-MIT
